@@ -15,7 +15,7 @@ const GetHelpSection = () => {
   return (
     <section className="colored-glass-section bg-gradient-to-br from-purple-900 to-purple-500/75">
       <SectionHeader title={getHelp.title} textColor="!text-blue-500" />
-      <div className="container mx-auto my-8 max-w-4xl px-4">
+      <div className="mx-auto my-8 w-full max-w-4xl px-4">
         <header className="mb-8 text-center">
           <h3 className="text-2xl font-bold text-white">{getHelp.subtitle}</h3>
         </header>
@@ -114,7 +114,7 @@ const RunListContainersSection = () => {
         textColor="!text-gray-900 dark:!text-white"
         title="Running a container &amp; listing running containers"
       />
-      <div className="container mx-auto max-w-4xl px-4 py-8">
+      <div className="mx-auto w-full max-w-4xl px-4 py-8">
         <p className="section-subtitle mb-10 text-center text-lg leading-relaxed !text-gray-900 dark:!text-white/90">
           This sample container will run a basic httpd server that serves its default index page.
         </p>
